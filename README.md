@@ -87,6 +87,7 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
 ## Publications
 
 - Flores-Piñas M, …, **Elizalde-Horcada M**, et al. Elucidating the mechanism underlying incomplete immune recovery in people living with HIV through CD4⁺ and CD8⁺ T cell multi-omics. *Molecular Medicine* 32:186 (2026). [doi](https://doi.org/10.1186/s10020-026-01575-5)
+- Sánchez-Jiménez P, …, **Elizalde-Horcada M**, et al. Transcriptomic profiling unveils novel therapeutic options for drug-resistant temporal lobe epilepsy. *European Journal of Pharmacology* 1006:178146 (2025). [doi](https://doi.org/10.1016/j.ejphar.2025.178146)
 - Ardanaz CG, …, **Elizalde-Horcada M**, et al. Astrocytic GLUT1 reduction paradoxically improves central and peripheral glucose homeostasis. *Science Advances* 10(42):eadp1115 (2024). [doi](https://doi.org/10.1126/sciadv.adp1115) · [code](https://github.com/marcos-bioinformatics/WGCNA_Mouse)
 - Flores A, **Elizalde-Horcada M**, et al. Predicting recanalization failure with conventional devices during endovascular treatment related to vessel occlusion. *Stroke: Vascular and Interventional Neurology* 4(5):e001371 (2024). [doi](https://doi.org/10.1161/SVIN.124.001371)
 - Peña KB, Riu F, Hernández A, Guilarte C, **Elizalde-Horcada M**, Parada D. Study of liquid-based cytology using next-generation sequencing as a liquid biopsy application in patients with advanced oncological disease. *Biomedicines* 11(6):1578 (2023). [doi](https://doi.org/10.3390/biomedicines11061578)
