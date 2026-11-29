@@ -1,7 +1,7 @@
 """Generate banner-dark.svg and banner-light.svg for the GitHub profile README.
 
-Motif: a small network with four modules (omics, structural, clinical, ML),
-the same four colours used for the skill rows in the README.
+Motif: a small network with three modules (omics, structural, clinical),
+the same three colours used for the skill rows in the README.
 """
 import math
 import random
@@ -16,10 +16,9 @@ random.seed(7)
 
 # module centres on the right half of the banner
 MODULES = [
-    ("omics", (800, 105), 9),
-    ("structural", (985, 80), 8),
-    ("clinical", (1090, 200), 7),
-    ("ml", (890, 220), 7),
+    ("omics", (835, 115), 10),
+    ("structural", (1040, 95), 9),
+    ("clinical", (955, 215), 8),
 ]
 
 nodes = []  # (x, y, module_index, is_hub)
@@ -47,20 +46,20 @@ for i, a in enumerate(nodes):
 
 # a few links between modules (hub to hub, plus two node-to-node bridges)
 hubs = [i for i, b in enumerate(nodes) if b[3]]
-inter = [(hubs[0], hubs[1]), (hubs[1], hubs[2]), (hubs[2], hubs[3]), (hubs[3], hubs[0])]
+inter = [(hubs[k], hubs[(k + 1) % len(hubs)]) for k in range(len(hubs))]
 inter_set = {tuple(sorted(e)) for e in inter}
 
 THEMES = {
     "dark": dict(
         bg1="#0d1117", bg2="#161b22", border="#30363d", ink="#e6edf3", ink2="#9da7b3",
-        edge="#8b949e", mods=["#2dd4bf", "#818cf8", "#fb7185", "#fbbf24"],
+        edge="#8b949e", mods=["#2dd4bf", "#818cf8", "#fb7185"],
     ),
     "light": dict(
         bg1="#ffffff", bg2="#f6f8fa", border="#d0d7de", ink="#1f2328", ink2="#59636e",
-        edge="#8c959f", mods=["#0f766e", "#4338ca", "#be123c", "#b45309"],
+        edge="#8c959f", mods=["#0f766e", "#4338ca", "#be123c"],
     ),
 }
-LABELS = ["Omics", "Structural bioinformatics", "Clinical data", "Machine learning"]
+LABELS = ["Omics", "Structural bioinformatics", "Clinical data"]
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 
 
@@ -68,7 +67,7 @@ def svg(theme):
     t = THEMES[theme]
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-        f'role="img" aria-label="Marcos Elizalde-Horcada, bioinformatician">',
+        f'role="img" aria-label="Marcos Elizalde-Horcada, bioinformatics scientist">',
         "<defs>",
         f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">'
         f'<stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>',
@@ -105,14 +104,12 @@ def svg(theme):
     # text block
     out += [
         f'<text x="64" y="112" font-family="{FONT}" font-size="46" font-weight="700" fill="{t["ink"]}">Marcos Elizalde-Horcada</text>',
-        f'<text x="66" y="152" font-family="{FONT}" font-size="22" fill="{t["ink2"]}">Bioinformatician · from raw data to results</text>',
+        f'<text x="66" y="152" font-family="{FONT}" font-size="22" fill="{t["ink2"]}">Bioinformatics Scientist · from raw data to results</text>',
     ]
-    # legend: four modules
-    # 2 x 2 grid: (column, row) for omics, structural, clinical, ml
-    grid = [(0, 0), (1, 0), (0, 1), (1, 1)]
+    # legend: one row, one entry per module
+    xs = [66, 166, 416]
     for k, lab in enumerate(LABELS):
-        c, r = grid[k]
-        x, ly = 66 + 170 * c, 212 + 34 * r
+        x, ly = xs[k], 222
         out.append(f'<circle cx="{x+6}" cy="{ly-6}" r="6" fill="{t["mods"][k]}"/>')
         out.append(
             f'<text x="{x+20}" y="{ly}" font-family="{FONT}" font-size="17" fill="{t["ink2"]}">{lab}</text>'

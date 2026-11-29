@@ -4,17 +4,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Marcos Elizalde-Horcada, bioinformatician: omics, structural bioinformatics, clinical data and machine learning">
+  <img src="assets/banner-light.svg" width="100%" alt="Marcos Elizalde-Horcada, bioinformatics scientist: omics, structural bioinformatics and clinical data">
 </picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/‹…›)
+<!-- ORCID: replace ‹…› with the iD (0000-0000-0000-0000) once the account exists. -->
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/‹…›)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=‹…›)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:‹…›)
+[![Email](https://img.shields.io/badge/marcos.elizaldeh@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:marcos.elizaldeh@gmail.com)
 
 </div>
 
-I'm a bioinformatician who takes biological and clinical data from the raw files to the figure in the paper. I have analysed transcriptomes, methylomes, proteomes, protein structures and clinical cohorts, in a hospital, research labs and ‹a company›, and I write the code so that someone else can run it again. Based in ‹city›.
+I'm a bioinformatics scientist who takes biological and clinical data from the raw files to the figure in the paper. I have analysed transcriptomes, methylomes, proteomes, microbiomes, protein structures and clinical cohorts, in a hospital, research labs and ‹a company›, and I write the code so that someone else can run it again. Based in ‹city›.
 
 ## Experience
 
@@ -52,10 +51,8 @@ I'm a bioinformatician who takes biological and clinical data from the raw files
       <img src="https://img.shields.io/badge/RNA--seq-0f766e?style=flat-square" alt="RNA-seq">
       <img src="https://img.shields.io/badge/DNA_methylation-0f766e?style=flat-square" alt="DNA methylation">
       <img src="https://img.shields.io/badge/Proteomics-0f766e?style=flat-square" alt="Proteomics">
+      <img src="https://img.shields.io/badge/Microbiome-0f766e?style=flat-square" alt="Microbiome">
       <img src="https://img.shields.io/badge/Co--expression_networks-0f766e?style=flat-square" alt="Co-expression networks">
-      <img src="https://img.shields.io/badge/Bioconductor-0f766e?style=flat-square" alt="Bioconductor">
-      <img src="https://img.shields.io/badge/limma_·_minfi_·_WGCNA-0f766e?style=flat-square" alt="limma, minfi, WGCNA">
-      <img src="https://img.shields.io/badge/HISAT2_·_StringTie-0f766e?style=flat-square" alt="HISAT2, StringTie">
     </td>
   </tr>
   <tr>
@@ -63,27 +60,16 @@ I'm a bioinformatician who takes biological and clinical data from the raw files
     <td>
       <img src="https://img.shields.io/badge/PDB_·_PDBe--PISA-4338ca?style=flat-square" alt="PDB, PDBe-PISA">
       <img src="https://img.shields.io/badge/AlphaFold_DB-4338ca?style=flat-square" alt="AlphaFold DB">
-      <img src="https://img.shields.io/badge/Molecular_dynamics-4338ca?style=flat-square" alt="Molecular dynamics">
-      <img src="https://img.shields.io/badge/MMseqs2-4338ca?style=flat-square" alt="MMseqs2">
+      <img src="https://img.shields.io/badge/AMBER-4338ca?style=flat-square" alt="AMBER">
+      <img src="https://img.shields.io/badge/SKEMPI-4338ca?style=flat-square" alt="SKEMPI">
     </td>
   </tr>
   <tr>
     <td><b>Clinical data</b></td>
     <td>
       <img src="https://img.shields.io/badge/Biostatistics-be123c?style=flat-square" alt="Biostatistics">
-      <img src="https://img.shields.io/badge/Propensity_scores-be123c?style=flat-square" alt="Propensity scores">
-      <img src="https://img.shields.io/badge/CDISC_SDTM_·_ADaM-be123c?style=flat-square" alt="CDISC SDTM, ADaM">
-      <img src="https://img.shields.io/badge/Tables_·_listings_·_figures-be123c?style=flat-square" alt="Tables, listings and figures">
-      <img src="https://img.shields.io/badge/Shiny_·_teal-be123c?style=flat-square" alt="Shiny, teal">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Machine learning</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Dataset_curation-b45309?style=flat-square" alt="Dataset curation">
-      <img src="https://img.shields.io/badge/Leakage--free_splits-b45309?style=flat-square" alt="Leakage-free splits">
-      <img src="https://img.shields.io/badge/XGBoost-b45309?style=flat-square" alt="XGBoost">
-      <img src="https://img.shields.io/badge/PCA_·_FAMD-b45309?style=flat-square" alt="PCA, FAMD">
+      <img src="https://img.shields.io/badge/Clinical_data_analysis-be123c?style=flat-square" alt="Clinical data analysis">
+      <img src="https://img.shields.io/badge/Shiny-be123c?style=flat-square" alt="Shiny">
     </td>
   </tr>
   <tr>
@@ -100,6 +86,9 @@ I'm a bioinformatician who takes biological and clinical data from the raw files
 
 ## Publications
 
-- **Science Advances** (2024) · Astrocytic GLUT1 reduction paradoxically improves central and peripheral glucose homeostasis · [doi](https://doi.org/10.1126/sciadv.adp1115)
-- **Molecular Neurobiology** (2023) · DNA methylation description of hippocampus, cortex, amygdala, and blood of drug-resistant temporal lobe epilepsy · [doi](https://doi.org/10.1007/s12035-022-03180-z)
-- ‹more on ORCID / Google Scholar›
+- Flores-Piñas M, …, **Elizalde-Horcada M**, et al. Elucidating the mechanism underlying incomplete immune recovery in people living with HIV through CD4⁺ and CD8⁺ T cell multi-omics. *Molecular Medicine* 32:186 (2026). [doi](https://doi.org/10.1186/s10020-026-01575-5)
+- Ardanaz CG, …, **Elizalde-Horcada M**, et al. Astrocytic GLUT1 reduction paradoxically improves central and peripheral glucose homeostasis. *Science Advances* 10(42):eadp1115 (2024). [doi](https://doi.org/10.1126/sciadv.adp1115) · [code](https://github.com/marcos-bioinformatics/WGCNA_Mouse)
+- Flores A, **Elizalde-Horcada M**, et al. Predicting recanalization failure with conventional devices during endovascular treatment related to vessel occlusion. *Stroke: Vascular and Interventional Neurology* 4(5):e001371 (2024). [doi](https://doi.org/10.1161/SVIN.124.001371)
+- Sánchez-Jiménez P, **Elizalde-Horcada M**, et al. DNA methylation description of hippocampus, cortex, amygdala, and blood of drug-resistant temporal lobe epilepsy. *Molecular Neurobiology* 60(4):2070–2085 (2023). [doi](https://doi.org/10.1007/s12035-022-03180-z) · [code](https://github.com/marcos-bioinformatics/Illumina850k_Methylation_data_analysis)
+
+<sub>Acknowledged in: Huber-Ruano I, et al. Orally administered *Odoribacter laneus* improves glucose control and inflammatory profile in obese mice by depleting circulating succinate. *Microbiome* 10:135 (2022). [doi](https://doi.org/10.1186/s40168-022-01306-y)</sub>
