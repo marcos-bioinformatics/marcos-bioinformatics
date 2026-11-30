@@ -17,13 +17,38 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
 
 ## Experience
 
-| When | Where | What I analysed | Code · output |
-|:--|:--|:--|:--|
-| 2025 – now | **InsAIght S.L.**<br><sub>Bioinformatics Scientist · Protein Design</sub> | Protein structures for machine learning: molecular dynamics, AlphaFold DB pipelines, protein–protein interface datasets | <sub>private code</sub> |
-| 2021 – 2024 | **IRB CatSud** (formerly IISPV), Reus<br><sub>Head of Bioinformatics Platform</sub> | Multi-omics of CD4⁺ and CD8⁺ T cells in people living with HIV. Next-generation sequencing of liquid-based cytology as a liquid biopsy in advanced cancer. Course on R, applied statistics and dimensionality reduction for students, physicians and researchers (100 attendees, 2024) | [![code](https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github)](https://github.com/marcos-bioinformatics/R_Statistics_Dimensionality_Reduction_Course) [![paper](https://img.shields.io/badge/Mol_Med-57606a?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1186/s10020-026-01575-5) [![paper](https://img.shields.io/badge/Biomedicines-57606a?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.3390/biomedicines11061578) |
-| 2022 – 2024 | **CIMA**<br><sub>Collaboration</sub> | Mouse brain proteomics (SWATH-MS): weighted co-expression network (WGCNA), module–trait correlation, hub proteins | [![code](https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github)](https://github.com/marcos-bioinformatics/WGCNA_Mouse) [![paper](https://img.shields.io/badge/Sci_Adv-57606a?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1126/sciadv.adp1115) |
-| 2021 | **Hospital Universitario de La Princesa**, Madrid<br><sub>Bioinformatics Scientist</sub> | Drug-resistant epilepsy. DNA methylation arrays (Illumina EPIC 850k): QC, normalisation, DMPs, DMRs, blood cell-composition correction. RNA-seq: count-matrix preprocessing, differential expression (DESeq2) and drug repurposing | [![code](https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github)](https://github.com/marcos-bioinformatics/Illumina850k_Methylation_data_analysis) [![paper](https://img.shields.io/badge/Mol_Neurobiol-57606a?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1007/s12035-022-03180-z) [![paper](https://img.shields.io/badge/Eur_J_Pharmacol-57606a?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.1016/j.ejphar.2025.178146) |
-| 2020 | **Universidad de Sevilla**<br><sub>MSc Genetics and Biotechnology</sub> | Diurnal RNA-seq time series of an alga: rhythmic genes, gene co-expression network, GO and KEGG enrichment | [![code](https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github)](https://github.com/marcos-bioinformatics/RNA_seq_K_nitens) [![thesis](https://img.shields.io/badge/MSc_thesis-57606a?style=flat-square)](https://github.com/marcos-bioinformatics/RNA_seq_K_nitens) |
+<table>
+  <tr>
+    <td>2025&nbsp;–&#8288;&nbsp;now</td>
+    <td><b>InsAIght S.L.</b><br><sub>Bioinformatics Scientist · Protein Design</sub></td>
+    <td>Protein structures for machine learning: molecular dynamics, AlphaFold DB pipelines, protein–protein interface datasets</td>
+    <td><sub>private code</sub></td>
+  </tr>
+  <tr>
+    <td>2021&nbsp;–&#8288;&nbsp;2024</td>
+    <td><b>IRB CatSud</b> (formerly IISPV), Reus<br><sub>Head of Bioinformatics Platform</sub></td>
+    <td>Multi-omics of CD4⁺ and CD8⁺ T cells in people living with HIV. Next-generation sequencing of liquid-based cytology as a liquid biopsy in advanced cancer. Course on R, applied statistics and dimensionality reduction for students, physicians and researchers (100 attendees, 2024)</td>
+    <td><a href="https://github.com/marcos-bioinformatics/R_Statistics_Dimensionality_Reduction_Course"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1186/s10020-026-01575-5"><img src="https://img.shields.io/badge/Mol_Med-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.3390/biomedicines11061578"><img src="https://img.shields.io/badge/Biomedicines-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></td>
+  </tr>
+  <tr>
+    <td>2022&nbsp;–&#8288;&nbsp;2024</td>
+    <td><b>CIMA</b><br><sub>Collaboration</sub></td>
+    <td>Mouse brain proteomics (SWATH-MS): weighted co-expression network (WGCNA), module–trait correlation, hub proteins</td>
+    <td><a href="https://github.com/marcos-bioinformatics/WGCNA_Mouse"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1126/sciadv.adp1115"><img src="https://img.shields.io/badge/Sci_Adv-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></td>
+  </tr>
+  <tr>
+    <td>2021</td>
+    <td><b>Hospital Universitario de La Princesa</b>, Madrid<br><sub>Bioinformatics Scientist</sub></td>
+    <td>Drug-resistant epilepsy. DNA methylation arrays (Illumina EPIC 850k): QC, normalisation, DMPs, DMRs, blood cell-composition correction. RNA-seq: count-matrix preprocessing, differential expression (DESeq2) and drug repurposing</td>
+    <td><a href="https://github.com/marcos-bioinformatics/Illumina850k_Methylation_data_analysis"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1007/s12035-022-03180-z"><img src="https://img.shields.io/badge/Mol_Neurobiol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.1016/j.ejphar.2025.178146"><img src="https://img.shields.io/badge/Eur_J_Pharmacol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></td>
+  </tr>
+  <tr>
+    <td>2020</td>
+    <td><b>Universidad de Sevilla</b><br><sub>MSc Genetics and Biotechnology</sub></td>
+    <td>Diurnal RNA-seq time series of an alga: rhythmic genes, gene co-expression network, GO and KEGG enrichment</td>
+    <td><a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/MSc_thesis-57606a?style=flat-square" alt="thesis"></a></td>
+  </tr>
+</table>
 
 ## Projects
 
