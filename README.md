@@ -19,34 +19,34 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
 
 <table>
   <tr>
-    <td><small>2025&nbsp;–&#8288;&nbsp;now</small></td>
-    <td><small><b>InsAIght S.L.</b><br><sub>Head of Data Science</sub></small></td>
-    <td><small>Protein structures for machine learning: molecular dynamics, AlphaFold DB, Foldseek, protein–protein interface datasets, SKEMPI. HPC at scale with SLURM (MareNostrum 5, Dardel)</small></td>
-    <td><small><sub>private code</sub></small></td>
+    <td><small><small>2025&nbsp;–&#8288;&nbsp;now</small></small></td>
+    <td><small><small><b>InsAIght S.L.</b><br><sub>Head of Data Science</sub></small></small></td>
+    <td><small><small>Protein structures for machine learning: molecular dynamics, AlphaFold DB, Foldseek, protein–protein interface datasets, SKEMPI. HPC at scale with SLURM (MareNostrum 5, Dardel)</small></small></td>
+    <td><small><small><sub>private code</sub></small></small></td>
   </tr>
   <tr>
-    <td><small>2021&nbsp;–&#8288;&nbsp;2024</small></td>
-    <td><small><b>IRB CatSud</b> (formerly IISPV)<br><sub>Head of Bioinformatics</sub></small></td>
-    <td><small>Multi-omic data analysis (transcriptomics, epigenomics, microbiome, proteomics). Clinical analysis of patient cohorts (head and neck cancer, NASH, stroke, HIV, obesity). Training of students, clinicians and researchers in R and basic statistics</small></td>
-    <td><small><a href="https://github.com/marcos-bioinformatics/R_Statistics_Dimensionality_Reduction_Course"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1186/s10020-026-01575-5"><img src="https://img.shields.io/badge/Mol_Med-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.3390/biomedicines11061578"><img src="https://img.shields.io/badge/Biomedicines-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></td>
+    <td><small><small>2021&nbsp;–&#8288;&nbsp;2024</small></small></td>
+    <td><small><small><b>IRB CatSud</b> (formerly IISPV)<br><sub>Head of Bioinformatics</sub></small></small></td>
+    <td><small><small>Multi-omic data analysis (transcriptomics, epigenomics, microbiome, proteomics). Clinical analysis of patient cohorts (head and neck cancer, NASH, stroke, HIV, obesity). Training of students, clinicians and researchers in R and basic statistics</small></small></td>
+    <td><small><small><a href="https://github.com/marcos-bioinformatics/R_Statistics_Dimensionality_Reduction_Course"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1186/s10020-026-01575-5"><img src="https://img.shields.io/badge/Mol_Med-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.3390/biomedicines11061578"><img src="https://img.shields.io/badge/Biomedicines-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></small></td>
   </tr>
   <tr>
-    <td><small>2022&nbsp;–&#8288;&nbsp;2024</small></td>
-    <td><small><b>CIMA</b><br><sub>Collaboration</sub></small></td>
-    <td><small>Mouse brain proteomics (SWATH-MS): weighted co-expression network (WGCNA), module–trait correlation, hub proteins</small></td>
-    <td><small><a href="https://github.com/marcos-bioinformatics/WGCNA_Mouse"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1126/sciadv.adp1115"><img src="https://img.shields.io/badge/Sci_Adv-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></td>
+    <td><small><small>2022&nbsp;–&#8288;&nbsp;2024</small></small></td>
+    <td><small><small><b>CIMA</b><br><sub>Collaboration</sub></small></small></td>
+    <td><small><small>Mouse brain proteomics (SWATH-MS): weighted co-expression network (WGCNA), module–trait correlation, hub proteins</small></small></td>
+    <td><small><small><a href="https://github.com/marcos-bioinformatics/WGCNA_Mouse"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1126/sciadv.adp1115"><img src="https://img.shields.io/badge/Sci_Adv-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></small></td>
   </tr>
   <tr>
-    <td><small>2021</small></td>
-    <td><small><b>Hospital Universitario de La Princesa</b>, Madrid<br><sub>Bioinformatics Scientist</sub></small></td>
-    <td><small>Drug-resistant epilepsy. DNA methylation arrays (Illumina EPIC 850k): QC, normalisation, DMPs, DMRs, blood cell-composition correction. RNA-seq: count-matrix preprocessing, differential expression (DESeq2) and drug repurposing</small></td>
-    <td><small><a href="https://github.com/marcos-bioinformatics/Illumina850k_Methylation_data_analysis"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1007/s12035-022-03180-z"><img src="https://img.shields.io/badge/Mol_Neurobiol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.1016/j.ejphar.2025.178146"><img src="https://img.shields.io/badge/Eur_J_Pharmacol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></td>
+    <td><small><small>2021</small></small></td>
+    <td><small><small><b>Hospital Universitario de La Princesa</b>, Madrid<br><sub>Bioinformatics Scientist</sub></small></small></td>
+    <td><small><small>Drug-resistant epilepsy. DNA methylation arrays (Illumina EPIC 850k): QC, normalisation, DMPs, DMRs, blood cell-composition correction. RNA-seq: count-matrix preprocessing, differential expression (DESeq2) and drug repurposing</small></small></td>
+    <td><small><small><a href="https://github.com/marcos-bioinformatics/Illumina850k_Methylation_data_analysis"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1007/s12035-022-03180-z"><img src="https://img.shields.io/badge/Mol_Neurobiol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.1016/j.ejphar.2025.178146"><img src="https://img.shields.io/badge/Eur_J_Pharmacol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></small></td>
   </tr>
   <tr>
-    <td><small>2020</small></td>
-    <td><small><b>Universidad de Sevilla</b><br><sub>MSc Genetics and Biotechnology</sub></small></td>
-    <td><small>MSc thesis: diurnal RNA-seq time series of an alga: rhythmic genes, RNA-seq preprocessing with HISAT2, gene co-expression network, GO and KEGG enrichment</small></td>
-    <td><small><a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/MSc_thesis-57606a?style=flat-square" alt="thesis"></a></small></td>
+    <td><small><small>2020</small></small></td>
+    <td><small><small><b>Universidad de Sevilla</b><br><sub>MSc Genetics and Biotechnology</sub></small></small></td>
+    <td><small><small>MSc thesis: diurnal RNA-seq time series of an alga: rhythmic genes, RNA-seq preprocessing with HISAT2, gene co-expression network, GO and KEGG enrichment</small></small></td>
+    <td><small><small><a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/MSc_thesis-57606a?style=flat-square" alt="thesis"></a></small></small></td>
   </tr>
 </table>
 
