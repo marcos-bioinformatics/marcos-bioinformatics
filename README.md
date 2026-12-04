@@ -19,43 +19,45 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
 
 <table>
   <tr>
-    <td>2025&nbsp;–&#8288;&nbsp;now</td>
-    <td><b>InsAIght S.L.</b><br><sub>Bioinformatics Scientist · Protein Design</sub></td>
-    <td>Protein structures for machine learning: molecular dynamics, AlphaFold DB pipelines, protein–protein interface datasets</td>
-    <td><sub>private code</sub></td>
+    <td><small>2025&nbsp;–&#8288;&nbsp;now</small></td>
+    <td><small><b>InsAIght S.L.</b><br><sub>Head of Data Science</sub></small></td>
+    <td><small>Protein structures for machine learning: molecular dynamics, AlphaFold DB, Foldseek, protein–protein interface datasets, SKEMPI. HPC at scale with SLURM (MareNostrum 5, Dardel)</small></td>
+    <td><small><sub>private code</sub></small></td>
   </tr>
   <tr>
-    <td>2021&nbsp;–&#8288;&nbsp;2024</td>
-    <td><b>IRB CatSud</b> (formerly IISPV), Reus<br><sub>Head of Bioinformatics Platform</sub></td>
-    <td>Multi-omics of CD4⁺ and CD8⁺ T cells in people living with HIV. Next-generation sequencing of liquid-based cytology as a liquid biopsy in advanced cancer. Course on R, applied statistics and dimensionality reduction for students, physicians and researchers (100 attendees, 2024)</td>
-    <td><a href="https://github.com/marcos-bioinformatics/R_Statistics_Dimensionality_Reduction_Course"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1186/s10020-026-01575-5"><img src="https://img.shields.io/badge/Mol_Med-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.3390/biomedicines11061578"><img src="https://img.shields.io/badge/Biomedicines-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></td>
+    <td><small>2021&nbsp;–&#8288;&nbsp;2024</small></td>
+    <td><small><b>IRB CatSud</b> (formerly IISPV), Reus<br><sub>Head of Bioinformatics</sub></small></td>
+    <td><small>Multi-omic data analysis (transcriptomics, epigenomics, microbiome, proteomics). Clinical analysis of patient cohorts (head and neck cancer, NASH, stroke, HIV, obesity). Training of students, clinicians and researchers in R and basic statistics</small></td>
+    <td><small><a href="https://github.com/marcos-bioinformatics/R_Statistics_Dimensionality_Reduction_Course"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1186/s10020-026-01575-5"><img src="https://img.shields.io/badge/Mol_Med-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.3390/biomedicines11061578"><img src="https://img.shields.io/badge/Biomedicines-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></td>
   </tr>
   <tr>
-    <td>2022&nbsp;–&#8288;&nbsp;2024</td>
-    <td><b>CIMA</b><br><sub>Collaboration</sub></td>
-    <td>Mouse brain proteomics (SWATH-MS): weighted co-expression network (WGCNA), module–trait correlation, hub proteins</td>
-    <td><a href="https://github.com/marcos-bioinformatics/WGCNA_Mouse"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1126/sciadv.adp1115"><img src="https://img.shields.io/badge/Sci_Adv-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></td>
+    <td><small>2022&nbsp;–&#8288;&nbsp;2024</small></td>
+    <td><small><b>CIMA</b><br><sub>Collaboration</sub></small></td>
+    <td><small>Mouse brain proteomics (SWATH-MS): weighted co-expression network (WGCNA), module–trait correlation, hub proteins</small></td>
+    <td><small><a href="https://github.com/marcos-bioinformatics/WGCNA_Mouse"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1126/sciadv.adp1115"><img src="https://img.shields.io/badge/Sci_Adv-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></td>
   </tr>
   <tr>
-    <td>2021</td>
-    <td><b>Hospital Universitario de La Princesa</b>, Madrid<br><sub>Bioinformatics Scientist</sub></td>
-    <td>Drug-resistant epilepsy. DNA methylation arrays (Illumina EPIC 850k): QC, normalisation, DMPs, DMRs, blood cell-composition correction. RNA-seq: count-matrix preprocessing, differential expression (DESeq2) and drug repurposing</td>
-    <td><a href="https://github.com/marcos-bioinformatics/Illumina850k_Methylation_data_analysis"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1007/s12035-022-03180-z"><img src="https://img.shields.io/badge/Mol_Neurobiol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.1016/j.ejphar.2025.178146"><img src="https://img.shields.io/badge/Eur_J_Pharmacol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></td>
+    <td><small>2021</small></td>
+    <td><small><b>Hospital Universitario de La Princesa</b>, Madrid<br><sub>Bioinformatics Scientist</sub></small></td>
+    <td><small>Drug-resistant epilepsy. DNA methylation arrays (Illumina EPIC 850k): QC, normalisation, DMPs, DMRs, blood cell-composition correction. RNA-seq: count-matrix preprocessing, differential expression (DESeq2) and drug repurposing</small></td>
+    <td><small><a href="https://github.com/marcos-bioinformatics/Illumina850k_Methylation_data_analysis"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1007/s12035-022-03180-z"><img src="https://img.shields.io/badge/Mol_Neurobiol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.1016/j.ejphar.2025.178146"><img src="https://img.shields.io/badge/Eur_J_Pharmacol-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></td>
   </tr>
   <tr>
-    <td>2020</td>
-    <td><b>Universidad de Sevilla</b><br><sub>MSc Genetics and Biotechnology</sub></td>
-    <td>Diurnal RNA-seq time series of an alga: rhythmic genes, gene co-expression network, GO and KEGG enrichment</td>
-    <td><a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/MSc_thesis-57606a?style=flat-square" alt="thesis"></a></td>
+    <td><small>2020</small></td>
+    <td><small><b>Universidad de Sevilla</b><br><sub>MSc Genetics and Biotechnology</sub></small></td>
+    <td><small>MSc thesis: diurnal RNA-seq time series of an alga: rhythmic genes, RNA-seq preprocessing with HISAT2, gene co-expression network, GO and KEGG enrichment</small></td>
+    <td><small><a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://github.com/marcos-bioinformatics/RNA_seq_K_nitens"><img src="https://img.shields.io/badge/MSc_thesis-57606a?style=flat-square" alt="thesis"></a></small></td>
   </tr>
 </table>
 
 ## Projects
 
-**[PPI_PDB_Scraper](https://github.com/marcos-bioinformatics/PPI_PDB_Scraper)** · a Snakemake workflow (Python + R) that turns the Protein Data Bank into a curated, leakage-free dataset of protein–protein interfaces for machine learning: PDBe-PISA energetics, structural QC, MMseqs2 clustering, train/test splits without homology leakage and checked hard negatives.
-<br><sub>Reference run: 164,000 PDB entries → 564,347 interfaces → **39,747** train/val pairs, **750** test pairs, **492** hard negatives, 0 leaks.</sub>
+**[PPI_bonds_tool](https://github.com/marcos-bioinformatics/PPI_bonds_tool)** <sub>(coming soon)</sub> · explainable geometric annotation of protein–protein interfaces in mmCIF files: for every contact between two chains it reports the rule that matched, the measured geometry, the thresholds and the margin, keeps near misses, and exports contact tables, sequence-aligned masks for machine learning, an HTML report and PyMOL/ChimeraX scripts. Benchmarked against Arpeggio and PLIP on SKEMPI 2.0, and against PISA on Docking Benchmark 5.5.
 
-**[afdb-curated-structures](https://github.com/marcos-bioinformatics/afdb-curated-structures)** <sub>(coming soon)</sub> · a pipeline that builds a non-redundant, high-confidence dataset of protein structures from AlphaFold DB v6 for training models. It starts from the AFDB clusters of Barrio-Hernández et al. (2023), built with MMseqs2 and Foldseek, keeps the very-high-confidence clusters, takes up to K models per cluster and describes every model (pLDDT, PAE, secondary structure, compactness), keeping the cluster id for cluster-aware splits.
+**[AFDB_curated_structures](https://github.com/marcos-bioinformatics/AFDB_curated_structures)** <sub>(coming soon)</sub> · a pipeline that builds a non-redundant, high-confidence dataset of protein structures from AlphaFold DB v6 for training models. It starts from the AFDB clusters of Barrio-Hernández et al. (2023), built with MMseqs2 and Foldseek, keeps the very-high-confidence clusters, takes up to K models per cluster and describes every model (pLDDT, PAE, secondary structure, compactness), keeping the cluster id for cluster-aware splits.
+
+**[PPI_PDB_scraper](https://github.com/marcos-bioinformatics/PPI_PDB_scraper)** · a Snakemake workflow (Python + R) that turns the Protein Data Bank into a curated, leakage-free dataset of protein–protein interfaces for machine learning: PDBe-PISA energetics, structural QC, MMseqs2 clustering, train/test splits without homology leakage and checked hard negatives.
+<br><sub>Reference run: 164,000 PDB entries → 564,347 interfaces → **39,747** train/val pairs, **750** test pairs, **492** hard negatives, 0 leaks.</sub>
 
 ## Technical skills
 
@@ -100,6 +102,7 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
     <td><b>Tools</b></td>
     <td>
       <img src="https://img.shields.io/badge/Snakemake-039475?style=flat-square" alt="Snakemake">
+      <img src="https://img.shields.io/badge/Cytoscape-F7931E?style=flat-square" alt="Cytoscape">
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
       <img src="https://img.shields.io/badge/Linux_·_HPC-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux, HPC">
       <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white" alt="RStudio">
