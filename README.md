@@ -26,7 +26,7 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
   </tr>
   <tr>
     <td><small>2021&nbsp;–&#8288;&nbsp;2024</small></td>
-    <td><small><b>IRB CatSud</b> (formerly IISPV), Reus<br><sub>Head of Bioinformatics</sub></small></td>
+    <td><small><b>IRB CatSud</b> (formerly IISPV)<br><sub>Head of Bioinformatics</sub></small></td>
     <td><small>Multi-omic data analysis (transcriptomics, epigenomics, microbiome, proteomics). Clinical analysis of patient cohorts (head and neck cancer, NASH, stroke, HIV, obesity). Training of students, clinicians and researchers in R and basic statistics</small></td>
     <td><small><a href="https://github.com/marcos-bioinformatics/R_Statistics_Dimensionality_Reduction_Course"><img src="https://img.shields.io/badge/code-1f6feb?style=flat-square&logo=github" alt="code"></a> <a href="https://doi.org/10.1186/s10020-026-01575-5"><img src="https://img.shields.io/badge/Mol_Med-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a> <a href="https://doi.org/10.3390/biomedicines11061578"><img src="https://img.shields.io/badge/Biomedicines-57606a?style=flat-square&logo=doi&logoColor=white" alt="paper"></a></small></td>
   </tr>
