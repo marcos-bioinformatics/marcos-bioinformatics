@@ -7,8 +7,6 @@
   <img src="assets/banner-light.svg" width="100%" alt="Marcos Elizalde-Horcada, bioinformatics scientist: omics, structural bioinformatics and clinical data">
 </picture>
 
-<!-- ORCID: replace ‹…› with the iD (0000-0000-0000-0000) once the account exists. -->
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/‹…›)
 [![Email](https://img.shields.io/badge/marcos.elizaldeh@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:marcos.elizaldeh@gmail.com)
 
 </div>
