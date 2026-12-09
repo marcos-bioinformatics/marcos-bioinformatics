@@ -1,5 +1,3 @@
-<!-- DRAFT: replace every ‹…› placeholder (dates, roles, links) before publishing. -->
-
 <div align="center">
 
 <picture>
@@ -11,7 +9,7 @@
 
 </div>
 
-I'm a bioinformatics scientist who takes biological and clinical data from the raw files to the figure in the paper. I have analysed transcriptomes, methylomes, proteomes, microbiomes, protein structures and clinical cohorts, in a hospital, research labs and ‹a company›, and I write the code so that someone else can run it again. Based in ‹city›.
+I'm a bioinformatics scientist who takes biological and clinical data from the raw files to the figure in the paper. I have analysed transcriptomes, methylomes, proteomes, microbiomes, protein structures and clinical cohorts, in a hospital, research labs and a biotech company, and I write the code so that someone else can run it again.
 
 ## Experience
 
@@ -50,7 +48,7 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
 
 ## Projects
 
-**[PPI_bonds_tool](https://github.com/marcos-bioinformatics/PPI_bonds_tool)** <sub>(coming soon)</sub> · explainable geometric annotation of protein–protein interfaces in mmCIF files: for every contact between two chains it reports the rule that matched, the measured geometry, the thresholds and the margin, keeps near misses, and exports contact tables, sequence-aligned masks for machine learning, an HTML report and PyMOL/ChimeraX scripts. Benchmarked against Arpeggio and PLIP on SKEMPI 2.0, and against PISA on Docking Benchmark 5.5.
+**PPI_bonds_tool** <sub>(coming soon)</sub> · explainable geometric annotation of protein–protein interfaces in mmCIF files: for every contact between two chains it reports the rule that matched, the measured geometry, the thresholds and the margin, keeps near misses, and exports contact tables, sequence-aligned masks for machine learning, an HTML report and PyMOL/ChimeraX scripts. Benchmarked against Arpeggio and PLIP on SKEMPI 2.0, and against PISA on Docking Benchmark 5.5.
 
 **[AFDB_curated_structures](https://github.com/marcos-bioinformatics/AFDB_curated_structures)** · a pipeline that builds a non-redundant, high-confidence dataset of protein structures from AlphaFold DB v6 for training models. It starts from the AFDB clusters of Barrio-Hernández et al. (2023), built with MMseqs2 and Foldseek, keeps the very-high-confidence clusters, takes up to K models per cluster and describes every model (pLDDT, PAE, secondary structure, compactness), keeping the cluster id for cluster-aware splits.
 
@@ -84,6 +82,7 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
     <td>
       <img src="https://img.shields.io/badge/PDB_·_PDBe--PISA-4338ca?style=flat-square" alt="PDB, PDBe-PISA">
       <img src="https://img.shields.io/badge/AlphaFold_DB-4338ca?style=flat-square" alt="AlphaFold DB">
+      <img src="https://img.shields.io/badge/Molecular_dynamics-4338ca?style=flat-square" alt="Molecular dynamics">
       <img src="https://img.shields.io/badge/AMBER-4338ca?style=flat-square" alt="AMBER">
       <img src="https://img.shields.io/badge/SKEMPI-4338ca?style=flat-square" alt="SKEMPI">
     </td>
@@ -103,6 +102,7 @@ I'm a bioinformatics scientist who takes biological and clinical data from the r
       <img src="https://img.shields.io/badge/Cytoscape-F7931E?style=flat-square" alt="Cytoscape">
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
       <img src="https://img.shields.io/badge/Linux_·_HPC-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux, HPC">
+      <img src="https://img.shields.io/badge/SLURM-0b7285?style=flat-square" alt="SLURM">
       <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white" alt="RStudio">
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
     </td>
