@@ -9,7 +9,7 @@
 
 </div>
 
-I'm a bioinformatics scientist who takes biological and clinical data from the raw files to the figure in the paper. I have analysed transcriptomes, methylomes, proteomes, microbiomes, protein structures and clinical cohorts, in a hospital, research labs and a biotech company, and I write the code so that someone else can run it again.
+I'm a bioinformatics scientist who takes biological and clinical data from the raw files to the figure in the paper. I have analysed transcriptomes, methylomes, proteomes, microbiomes, protein structures and clinical cohorts, in three hospitals, different research labs and a biotech company. Also, I like teaching.
 
 ## Experience
 
