@@ -104,7 +104,7 @@ def svg(theme):
     # text block
     out += [
         f'<text x="64" y="112" font-family="{FONT}" font-size="46" font-weight="700" fill="{t["ink"]}">Marcos Elizalde-Horcada</text>',
-        f'<text x="66" y="152" font-family="{FONT}" font-size="22" fill="{t["ink2"]}">Bioinformatics Scientist · from raw data to results</text>',
+        f'<text x="66" y="152" font-family="{FONT}" font-size="22" fill="{t["ink2"]}">Bioinformatics Scientist</text>',
     ]
     # legend: one row, one entry per module
     xs = [66, 166, 416]
